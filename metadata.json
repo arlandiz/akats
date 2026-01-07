@@ -1,0 +1,7 @@
+{
+  "name": "Akats Construction Inc. - Modern Portal",
+  "description": "A high-conversion, professional construction company website featuring intelligent multilingual chatbot and voice support for seamless estimate intake.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
